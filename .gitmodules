@@ -1,3 +1,4 @@
 [submodule "plutovg"]
 	path = plutovg
-	url = https://github.com/sammycage/plutovg.git
+	url = https://github.com/alexbsys/plutovg.git
+	branch = esp32
